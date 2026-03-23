@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Check-In</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎉 Upcoming Online Events</h1>
+
+<div class="container">
+
+    <!-- 1 -->
+    <div class="card">
+        <img src="https://picsum.photos/id/1011/300/150">
+        <h3>Tech Innovation Summit</h3>
+        <p><b>Date:</b> Dec 10, 2025</p>
+        <p><b>Time:</b> 10:00 AM - 12:00 PM</p>
+        <p><b>Venue:</b> Online (Zoom)</p>
+        <button onclick="showQR(
+            'Tech Innovation Summit',
+            'Dec 10, 2025 • 10:00 AM - 12:00 PM'
+        )">Check In</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+        <img src="https://picsum.photos/id/1015/300/150">
+        <h3>Digital Marketing Workshop</h3>
+        <p><b>Date:</b> Dec 11, 2025</p>
+        <p><b>Time:</b> 2:00 PM - 4:00 PM</p>
+        <p><b>Venue:</b> Online (Zoom)</p>
+        <button onclick="showQR(
+            'Digital Marketing Workshop',
+            'Dec 11, 2025 • 2:00 PM - 4:00 PM'
+        )">Check In</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+        <img src="https://picsum.photos/id/1016/300/150">
+        <h3>Leadership & Team Building</h3>
+        <p><b>Date:</b> Dec 12, 2025</p>
+        <p><b>Time:</b> 9:00 AM - 11:00 AM</p>
+        <p><b>Venue:</b> Online (Google Meet)</p>
+        <button onclick="showQR(
+            'Leadership & Team Building',
+            'Dec 12, 2025 • 9:00 AM - 11:00 AM'
+        )">Check In</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+        <img src="https://picsum.photos/id/1020/300/150">
+        <h3>AI & Machine Learning Bootcamp</h3>
+        <p><b>Date:</b> Dec 14, 2025</p>
+        <p><b>Time:</b> 1:00 PM - 3:00 PM</p>
+        <p><b>Venue:</b> Online (Zoom)</p>
+        <button onclick="showQR(
+            'AI Bootcamp',
+            'Dec 14, 2025 • 1:00 PM - 3:00 PM'
+        )">Check In</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+        <img src="https://picsum.photos/id/1024/300/150">
+        <h3>Entrepreneurship Talk</h3>
+        <p><b>Date:</b> Dec 15, 2025</p>
+        <p><b>Time:</b> 5:00 PM - 6:30 PM</p>
+        <p><b>Venue:</b> Online (Zoom)</p>
+        <button onclick="showQR(
+            'Entrepreneurship Talk',
+            'Dec 15, 2025 • 5:00 PM - 6:30 PM'
+        )">Check In</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+        <img src="https://picsum.photos/id/1035/300/150">
+        <h3>UI/UX Design Conference</h3>
+        <p><b>Date:</b> Dec 16, 2025</p>
+        <p><b>Time:</b> 7:00 PM - 9:00 PM</p>
+        <p><b>Venue:</b> Online (Google Meet)</p>
+        <button onclick="showQR(
+            'UI/UX Design Conference',
+            'Dec 16, 2025 • 7:00 PM - 9:00 PM'
+        )">Check In</button>
+    </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="qrModal" class="modal">
+    <div class="modal-content">
+
+        <h2 id="eventTitle"></h2>
+        <p id="eventDate"></p>
+
+        <div id="qrcode"></div>
+
+        <button class="close-btn" onclick="closeQR()">Close</button>
+
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
